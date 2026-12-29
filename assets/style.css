@@ -1,0 +1,500 @@
+
+/* ==========================================
+   AI EXPENSE INTELLIGENCE
+   NEO FINTECH THEME
+========================================== */
+
+:root {
+    --bg: #171321;
+    --surface: #241c32;
+    --surface-light: #302541;
+    --purple: #9865ed;
+    --purple-light: #b99aff;
+    --coral: #ff806e;
+    --lavender: #d4c5f7;
+    --text: #f8f5ff;
+    --muted: #b9aec9;
+    --border: rgba(212, 197, 247, 0.16);
+}
+
+/* Main background */
+
+.stApp {
+    background:
+        radial-gradient(ellipse at 15% 15%,
+        rgba(152,101,237,0.17), transparent 40%),
+        radial-gradient(ellipse at 90% 85%,
+        rgba(255,128,110,0.10), transparent 35%),
+        var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", sans-serif;
+}
+
+[data-testid="stAppViewContainer"] {
+    background: transparent;
+}
+
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+/* Main layout */
+
+.block-container {
+    max-width: 1250px;
+    padding-top: 1.5rem;
+    padding-bottom: 2rem;
+}
+
+/* Headings */
+
+h1, h2, h3 {
+    color: var(--text) !important;
+    font-weight: 700 !important;
+}
+
+p, label {
+    color: var(--muted);
+}
+
+/* Login and Registration form */
+
+[data-testid="stForm"] {
+    background: rgba(48, 37, 65, 0.72);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 24px;
+    backdrop-filter: blur(16px);
+    box-shadow: 0 15px 45px rgba(0,0,0,0.20);
+}
+
+/* Input fields */
+
+[data-testid="stTextInput"] input,
+[data-testid="stTextArea"] textarea,
+[data-testid="stNumberInput"] input {
+    background: #211a2e !important;
+    color: white !important;
+    border: 1px solid #59476f !important;
+    border-radius: 10px !important;
+    min-height: 44px;
+}
+
+[data-testid="stTextInput"] input:focus,
+[data-testid="stTextArea"] textarea:focus {
+    border-color: var(--purple) !important;
+    box-shadow: 0 0 0 2px rgba(152,101,237,0.18) !important;
+}
+
+/* Placeholder */
+
+input::placeholder,
+textarea::placeholder {
+    color: #9589a8 !important;
+}
+
+/* Buttons */
+
+.stButton > button,
+[data-testid="stFormSubmitButton"] button {
+    background: linear-gradient(
+        110deg,
+        #8956df,
+        #a477f5,
+        #ff806e
+    ) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 11px !important;
+    min-height: 45px;
+    font-weight: 650 !important;
+    transition: 0.25s ease;
+}
+
+.stButton > button:hover,
+[data-testid="stFormSubmitButton"] button:hover {
+    filter: brightness(1.12);
+    transform: translateY(-2px);
+    box-shadow: 0 7px 20px rgba(152,101,237,0.25);
+}
+
+/* Radio buttons */
+
+[data-testid="stRadio"] label {
+    color: var(--text) !important;
+}
+
+/* Select boxes */
+
+[data-testid="stSelectbox"] div[data-baseweb="select"] > div {
+    background: var(--surface-light);
+    border-color: var(--border);
+    color: white;
+    border-radius: 10px;
+}
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    background: var(--surface);
+    border-right: 1px solid var(--border);
+}
+
+/* Metrics */
+
+[data-testid="stMetric"] {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px;
+}
+
+/* Tables */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border);
+    border-radius: 14px;
+}
+
+/* Alerts */
+
+[data-testid="stAlert"] {
+    border-radius: 12px;
+}
+
+/* Divider */
+
+hr {
+    border-color: var(--border);
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+    width: 7px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #7955ad;
+    border-radius: 10px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .block-container {
+        padding: 1rem;
+    }
+
+    [data-testid="stForm"] {
+        padding: 15px;
+    }
+}
+
+/* ==========================================
+   SPLIT SCREEN AUTHENTICATION DESIGN
+========================================== */
+
+.brand-panel {
+    min-height: 650px;
+    padding: 45px 38px;
+    border-radius: 24px;
+    background:
+        radial-gradient(circle at 90% 10%,
+        rgba(255,128,110,0.22), transparent 35%),
+        linear-gradient(145deg, #302344, #1d192b 75%);
+    border: 1px solid rgba(212,197,247,0.18);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.22);
+    position: relative;
+    overflow: hidden;
+}
+
+.brand-logo {
+    font-size: 42px;
+    color: #ff806e;
+    margin-bottom: 12px;
+}
+
+.brand-name {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: white;
+    line-height: 1.3;
+}
+
+.brand-name span {
+    color: #b99aff;
+}
+
+.brand-line {
+    width: 65px;
+    height: 4px;
+    border-radius: 10px;
+    margin-top: 25px;
+    background: linear-gradient(90deg, #9865ed, #ff806e);
+}
+
+.brand-heading {
+    font-size: 39px !important;
+    line-height: 1.25;
+    margin-top: 65px;
+}
+
+.brand-heading span {
+    color: #ff9a85;
+}
+
+.brand-description {
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 390px;
+    margin-top: 18px;
+}
+
+.brand-features {
+    margin-top: 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    color: #e4dafa;
+    font-size: 14px;
+}
+
+.brand-quote {
+    margin-top: 45px;
+    padding: 17px;
+    border-left: 3px solid #ff806e;
+    background: rgba(255,255,255,0.04);
+    border-radius: 0 12px 12px 0;
+    color: #d4c5f7;
+    font-style: italic;
+    line-height: 1.7;
+}
+
+.brand-footer {
+    margin-top: 30px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #9585ad;
+}
+
+/* Right Authentication Panel */
+
+.auth-panel {
+    padding: 65px 35px 25px;
+    max-width: 500px;
+    margin: auto;
+}
+
+.auth-heading {
+    margin-bottom: 30px;
+}
+
+.auth-eyebrow {
+    color: #ff9a85;
+    letter-spacing: 2px;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.auth-heading h1 {
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+.auth-heading p {
+    font-size: 14px;
+}
+
+.auth-footer {
+    text-align: center;
+    color: #9589a8;
+    font-size: 12px;
+    margin-top: 35px;
+}
+
+/* Radio selector */
+
+[data-testid="stRadio"] > div {
+    gap: 12px;
+}
+
+[data-testid="stRadio"] label {
+    background: #292139;
+    border: 1px solid rgba(212,197,247,0.15);
+    padding: 9px 18px;
+    border-radius: 10px;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+    .brand-panel {
+        min-height: auto;
+        padding: 30px;
+    }
+
+    .brand-heading {
+        margin-top: 30px;
+        font-size: 30px !important;
+    }
+
+    .auth-panel {
+        padding: 30px 10px;
+    }
+}
+
+/* ==========================================
+   DASHBOARD DESIGN
+========================================== */
+
+.dashboard-header {
+    background: linear-gradient(
+        120deg,
+        #302541,
+        #241c32,
+        #38264d
+    );
+    padding: 30px;
+    border: 1px solid rgba(185, 154, 255, 0.2);
+    border-radius: 20px;
+    margin-bottom: 22px;
+}
+
+.dashboard-eyebrow {
+    color: #ff806e;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.dashboard-header h1 {
+    color: #f8f5ff;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.dashboard-header p {
+    color: #b9aec9;
+    font-size: 15px;
+}
+
+/* Metric Cards */
+
+[data-testid="stMetric"] {
+    background: #241c32;
+    border: 1px solid rgba(185, 154, 255, 0.2);
+    padding: 22px;
+    border-radius: 16px;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #b9aec9;
+}
+
+[data-testid="stMetricValue"] {
+    color: #f8f5ff;
+    font-weight: 700;
+}
+
+/* Section Headings */
+
+[data-testid="stMain"] h2,
+[data-testid="stMain"] h3 {
+    color: #f8f5ff;
+}
+
+/* Data Table */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid rgba(185, 154, 255, 0.2);
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    background: #1b1727;
+    border-right: 1px solid rgba(185, 154, 255, 0.15);
+}
+
+/* ==========================================
+   COMPACT ONE-PAGE OVERVIEW DASHBOARD
+========================================== */
+
+.dashboard-header {
+    padding: 16px 22px !important;
+    margin-bottom: 12px !important;
+    border-radius: 16px !important;
+}
+
+.dashboard-header h1 {
+    font-size: 25px !important;
+    margin-bottom: 4px !important;
+}
+
+.dashboard-header p {
+    font-size: 13px !important;
+    margin-bottom: 0 !important;
+}
+
+.dashboard-eyebrow {
+    font-size: 10px !important;
+    margin-bottom: 5px !important;
+}
+
+[data-testid="stMainBlockContainer"] {
+    max-width: 100% !important;
+    padding-top: 0.8rem !important;
+    padding-bottom: 0.5rem !important;
+}
+
+[data-testid="stMetric"] {
+    padding: 12px 16px !important;
+    min-height: 95px;
+}
+
+[data-testid="stMetricLabel"] {
+    font-size: 12px !important;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: 25px !important;
+}
+
+[data-testid="stMain"] h2 {
+    font-size: 19px !important;
+}
+
+[data-testid="stMain"] h3 {
+    font-size: 16px !important;
+}
+
+[data-testid="stMain"] hr {
+    margin-top: 8px !important;
+    margin-bottom: 8px !important;
+}
+
+[data-testid="stDataFrame"] {
+    max-height: none !important;
+}
+@media (max-width: 768px) {
+    .dashboard-header {
+        padding: 14px !important;
+    }
+
+    .dashboard-header h1 {
+        font-size: 21px !important;
+    }
+
+    [data-testid="stMetricValue"] {
+        font-size: 20px !important;
+    }
+}
+
+
+

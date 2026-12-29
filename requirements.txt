@@ -1,0 +1,13 @@
+
+streamlit
+pandas
+numpy
+plotly
+mysql-connector-python
+pillow
+google-genai
+python-dotenv
+pytesseract
+scikit-learn
+openpyxl
+reportlab
