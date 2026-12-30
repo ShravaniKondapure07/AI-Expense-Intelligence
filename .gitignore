@@ -23,3 +23,5 @@ app copy.py
 .idea/
 .DS_Store
 Thumbs.db
+# Database connection backup
+database/db_connection copy.py
